@@ -1,0 +1,26 @@
+{
+  "name": "supabase-auth-migration",
+  "version": "0.1.0",
+  "description": "Zero-downtime auth provider migration toolkit for switching to Supabase Auth with session bridging",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch"
+  },
+  "keywords": ["supabase", "auth", "migration", "session-bridge", "zero-downtime"],
+  "author": "Nick Krzemienski",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/krzemienski/supabase-auth-migration"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.47.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "@types/node": "^22.0.0"
+  }
+}
